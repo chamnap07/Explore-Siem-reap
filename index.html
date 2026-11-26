@@ -1,0 +1,1052 @@
+ <!DOCTYPE html>
+
+<html lang=“en”>
+
+<head>
+
+    <meta charset=“UTF-8”>
+
+    <meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
+
+    <title>Explore Siem Reap</title>
+
+    <style>
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background: #f8f8f5;
+
+            color: #333;
+
+        }
+
+        header {
+
+            background: #173b35;
+
+            padding: 22px 8%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 15px;
+
+        }
+
+        .logo {
+
+            color: white;
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin-left: 20px;
+
+        }
+.hero {
+min-height: 500px;
+background: linear-gradient(
+rgba(0, 0, 0, 0.45),
+rgba(0, 0, 0, 0.45)
+), url("Angkor-wat.jpg") center/cover;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: white;
+padding: 30px;
+}
+
+.hero h1 {
+font-size: 48px;
+margin-bottom: 20px;
+}
+
+.hero p {
+font-size: 19px;
+margin-bottom: 30px;
+}
+
+.button {
+background: #d6a84f;
+color: red;
+padding: 14px 30px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+}
+
+        .services {
+
+            padding: 60px 8%;
+
+            text-align: center;
+
+        }
+
+        .services h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 30px;
+
+            color: #173b35;
+
+        }
+
+        .service-box {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            flex-wrap: wrap;
+
+        }
+
+        .service {
+
+            background: white;
+
+            padding: 35px;
+
+            width: 250px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 3px 12px #ddd;
+
+        }
+
+       .service h3 {
+    color: #173b35;
+    margin-bottom: 12px;
+}
+.about {
+    background: #f4f7f5;
+    padding: 40px 25px;
+    margin: 40px auto;
+    max-width: 900px;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+
+.about h2 {
+    color: #173b35;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #444;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+.why-us {
+    background: #f4f7f5;
+    padding: 40px 25px;
+    margin: 40px auto;
+    max-width: 1000px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.why-us h2 {
+    color: #173b35;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.why-item {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 650px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.why-item h3 {
+    color: #173b35;
+    margin-bottom: 10px;
+}
+
+.why-item p {
+    color: #444;
+    line-height: 1.6;
+}
+/* Footer */
+footer {
+    background: #173b35;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+footer h2 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+footer a {
+    color: #25D366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+nav {
+    background: #173b35;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #25D366;
+}
+@media (max-width: 600px) {
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 8px;
+}
+
+nav a {
+    margin: 0;
+    font-size: 14px;
+}
+.tour {
+    padding: 15px;
+    margin: 12px 10px;
+}
+
+.tour img {
+    height: 180px;
+}
+}
+
+.tuk-tuk-tours {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.tuk-tuk-tours h2 {
+    color: #173b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.tuk-tuk-tours > p {
+    margin-bottom: 30px;
+    color: #666;
+}
+
+ .tour{
+    background: white;
+    padding: 25px;
+    margin: 18px auto;
+    max-width: 650px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #ddd;
+    text-align: left;
+}
+.tour img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.tour a {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.tour a:hover {
+    background: #128C7E;
+}
+
+.tour h3 {
+
+    color: #173b35;
+    margin-bottom: 12px;
+}
+
+.tour p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.tour strong {
+    color: #d6a84f;
+    font-size: 20px;
+}
+
+
+        footer {
+
+            background: #173b35;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+
+        }
+
+        @media (max-width: 600px) {
+
+            .hero h1 {
+
+                font-size: 34px;
+
+            }
+
+            nav a {
+
+                margin-left: 8px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">EXPLORE SIEM REAP</div>
+
+   <nav>
+    <a href="#home">Home</a>
+    <a href="#tuktuk">Tuk Tuk</a>
+    <a href="#private-car">Private Car</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+[11/24/2026 11:26 PM] រ៉ា វ៉ាលិនធីណា | Ra Valenthina: DOCTYPE html>
+
+<html lang=“en”>
+
+<head>
+
+    <meta charset=“UTF-8”>
+
+    <meta name=“viewport” content=“width=device-width, initial-scale=1.0”>
+
+    <title>Explore Siem Reap</title>
+
+    <style>
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background: #f8f8f5;
+
+            color: #333;
+
+        }
+
+        header {
+
+            background: #173b35;
+
+            padding: 22px 8%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 15px;
+
+        }
+
+        .logo {
+
+            color: white;
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+        }
+
+        nav a {
+
+            color: white;
+
+            text-decoration: none;
+
+            margin-left: 20px;
+
+        }
+.hero {
+min-height: 500px;
+background: linear-gradient(
+rgba(0, 0, 0, 0.45),
+rgba(0, 0, 0, 0.45)
+), url("Angkor-wat.jpg") center/cover;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: white;
+padding: 30px;
+}
+
+.hero h1 {
+font-size: 48px;
+margin-bottom: 20px;
+}
+
+.hero p {
+font-size: 19px;
+margin-bottom: 30px;
+}
+
+.button {
+background: #d6a84f;
+color: red;
+padding: 14px 30px;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+}
+
+        .services {
+
+            padding: 60px 8%;
+
+            text-align: center;
+
+        }
+
+        .services h2 {
+
+            font-size: 32px;
+
+            margin-bottom: 30px;
+
+            color: #173b35;
+
+        }
+
+        .service-box {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 25px;
+
+            flex-wrap: wrap;
+
+        }
+
+        .service {
+
+            background: white;
+
+            padding: 35px;
+
+            width: 250px;
+
+            border-radius: 10px;
+
+            box-shadow: 0 3px 12px #ddd;
+
+        }
+
+        .service h3 {
+
+            color: #173b35;
+
+            margin-bottom: 12px;
+
+        }
+.service h2 {
+    color: #173b35;
+    font-size: 28px;
+
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+        footer {
+
+            background: #173b35;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 25px;
+
+        }
+
+        @media (max-width: 600px) {
+
+            .hero h1 {
+
+                font-size: 34px;
+
+            }
+
+            nav a {
+
+                margin-left: 8px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class=“logo”>EXPLORE SIEM REAP</div>
+
+    <nav>
+
+        <a href=“#”>Home</a>
+
+        <a href=“#services”>Services</a>
+
+        <a href=“#contact”>Contact</a>
+
+    </nav>
+
+</header>
+
+<section class="hero" id="home">
+
+    <h1>Discover the Heart of Cambodia</h1>
+
+    <p>Explore Angkor Wat and experience unforgettable journeys.</p>
+
+    <a href=“#services” class=“button”>Explore Our Tours</a>
+
+</section>
+
+<section class=“services” id=“services”>
+
+    <h2>Our Services</h2>
+
+    <div class=“service-box”>
+
+        <div class=“service”>
+
+            <h3>Tuk Tuk Service</h3>
+
+            <p>Enjoy your journey around Siem Reap.</p>
+
+        </div>
+
+        <div class=“service”>
+
+            <h3>Private Car</h3>
+
+            <p>Comfortable private transportation.</p>
+
+        </div>
+
+        <div class=“service”>
+<div class="tour">
+    <img src="Sunrise-Small-Tour.jpg" alt="Sunrise Small Tour">
+    <h4>1. Sunrise / Sunset + Small Tour</h4>
+    <p>Price: <strong>$25</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Small%20Tour%20by%20Tuk%20Tuk%20for%20%2425" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Preah-Khan.jpg" alt="Preah Khan temple">
+    <h4>2. Sunrise / Sunset + Big Tour</h4>
+    <p>Price: <strong>$25</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Big%20Tour%20by%20Tuk%20Tuk%20for%20%2425" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Bayon.jpg" alt="Bayon temple">
+    <h4>3. Small Tour + Big Tour</h4>
+    <p>Price: <strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Big%20Tour%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Banteay-Srey.jpg" alt="Banteay Srey temple">
+    <h4>4. Small Tour + Banteay Srei</h4>
+    <p>Price: <strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Banteay%20Srei%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Banteay-Srey.jpg" alt="Banteay Srey temple">
+    <h4>5. Big Tour + Banteay Srei</h4>
+    <p>Price: <strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Big%20Tour%20%2B%20Banteay%20Srei%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Kbal-Spean.jpg" alt="Kbal-Spean waterfall">
+    <h4>6. Banteay Srei + Kbal Spean</h4>
+    <p>Price: <strong>$35</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Kbal%20Spean%20by%20Tuk%20Tuk%20for%20%2435" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Bakong.jpg" alt="Bakong temple">
+    <h4>7. Small / Big Tour + Roluos Group</h4>
+    <p>Price: <strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20%2F%20Big%20Tour%20%2B%20Roluos%20Group%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Beng-Mealea.jpg" alt="Beng Mealea temple">
+    <h4>8. Roluos Group + Floating Village + Beng Mealea</h4>
+    <p>Price: <strong>$45</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Roluos%20Group%20%2B%20Floating%20Village%20%2B%20Beng%20Mealea%20by%20Tuk%20Tuk%20for%20%2445" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Banteay-Srey.jpg" alt="Banteay Srey temple">
+    <h4>9. Banteay Srei + Beng Mealea</h4>
+    <p>Price: <strong>$50</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Beng%20Mealea%20by%20Tuk%20Tuk%20for%20%2450" target="_blank">Book Now</a>
+</div>
+
+
+    </div>
+
+</section>
+
+<footer id=“contact”>
+
+    <p>Explore Siem Reap | Discover Cambodia</p>
+
+</footer>
+
+</body>
+
+</html>
+<section class="hero">
+
+    <h1>Discover the Heart of Cambodia</h1>
+
+    <p>Explore Angkor Wat and experience unforgettable journeys.</p>
+
+    <a href=“#services” class=“button”>Explore Our Tours</a>
+
+</section>
+
+<section class=“services” id=“services”>
+
+    <h2>Our Services</h2>
+    <div class="tour">
+    <h3>Small Circuit Tour</h3>
+    <p>Angkor Wat, Bayon and Ta Prohm Temples</p>
+    <strong>$20 / Tuk Tuk</strong>
+</div>
+
+<div class="tour">
+    <h3>Grand Circuit Tour</h3>
+    <p>Preah Khan, Neak Pean, Ta Som, East Mebon and Pre Rup Temples</p>
+    <strong>$20 / Tuk Tuk</strong>
+</div>
+<h2>Private Car Service</h2>
+
+<div class="tour">
+    <h3>Small Circuit Tour</h3>
+    <p>Angkor Wat, Bayon and Ta Prohm Temples</p>
+    <strong>$35 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Grand Circuit Tour</h3>
+    <p>Preah Khan, Neak Pean, Ta Som, East Mebon and Pre Rup</p>
+    <strong>$35 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Outside Tour</h3>
+    <p>Banteay Srei and Banteay Samre Temples</p>
+    <strong>$45 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Roluos Group & Floating Village</h3>
+    <p>Explore the Roluos Group Temples and Floating Village</p>
+    <strong>$35 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Beng Mealea Tour</h3>
+    <p>Visit the magnificent Beng Mealea Temple</p>
+    <strong>$55 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Kulen Mountain Tour</h3>
+    <p>Explore the beautiful Kulen Mountain</p>
+    <strong>$70 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Banteay Srei & Beng Mealea Tour</h3>
+    <p>Visit Banteay Srei and Beng Mealea Temples</p>
+    <strong>$70 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Koh Ker & Beng Mealea Tour</h3>
+    <p>Explore Koh Ker and Beng Mealea Temples</p>
+    <strong>$110 / Car</strong>
+    <p>1–4 Passengers</p>
+</div>
+
+<div class="tour">
+    <h3>Airport Pick-up & Drop-off</h3>
+    <p>Pick-up from Siem Reap Angkor International Airport or transfer from your hotel to the airport.</p>
+    <strong>$30 / One Way</strong>
+    <p>Private Car · 1–4 Passengers</p>
+</div>
+
+<p>All tour prices are per car, not per person.</p>
+    <h3>Outside Tour</h3>
+    <p>Banteay Srei and Banteay Samre Temples</p>
+    <strong>$25 / Tuk Tuk</strong>
+</div>
+
+<div class="tour">
+    <h3>Roluos Group & Floating Village</h3>
+    <p>Explore Roluos Group Temples and the Floating Village</p>
+    <strong>$20 / Tuk Tuk</strong>
+</div>
+
+<div class="tour">
+    <h3>Beng Mealea Tour</h3>
+    <p>Visit the mysterious Beng Mealea Temple</p>
+    <strong>$40 / Tuk Tuk</strong>
+</div>
+
+
+    <div class="service-box">
+
+        <div class="service">
+
+            <h3>Tuk Tuk Service</h3>
+
+            <p>Enjoy your journey around Siem Reap.</p>
+
+        </div>
+
+        <div class="service">
+
+            <h3>Private Car</h3>
+
+            <p>Comfortable private transportation.</p>
+
+        </div>
+
+        <div class="service">
+<h2 id="tuktuk">Tuk Tuk Tour Packages</h2>
+
+<div class="tour">
+    <img src="Angkor-wat.jpg" alt="Angkor wat">
+    <h3>1. Sunrise / Sunset + Small Tour</h3>
+    <p><strong>$25</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Small%20Tour%20by%20Tuk%20Tuk%20for%20%2425" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>2. Sunrise / Sunset + Big Tour</h3>
+    <p><strong>$25</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Big%20Tour%20by%20Tuk%20Tuk%20for%20%2425" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>3. Small Tour + Big Tour</h3>
+    <p><strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Big%20Tour%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>4. Small Tour + Banteay Srei</h3>
+    <p><strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Banteay%20Srei%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>5. Big Tour + Banteay Srei</h3>
+    <p><strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Big%20Tour%20%2B%20Banteay%20Srei%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>6. Banteay Srei + Kbal Spean</h3>
+    <p><strong>$35</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Kbal%20Spean%20by%20Tuk%20Tuk%20for%20%2435" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>7. Small / Big Tour + Roluos Group</h3>
+    <p><strong>$30</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20%2F%20Big%20Tour%20%2B%20Roluos%20Group%20by%20Tuk%20Tuk%20for%20%2430" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>8. Roluos Group + Floating Village + Beng Mealea</h3>
+    <p><strong>$45</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Roluos%20Group%20%2B%20Floating%20Village%20%2B%20Beng%20Mealea%20by%20Tuk%20Tuk%20for%20%2445" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <h3>9. Banteay Srei + Beng Mealea</h3>
+    <p><strong>$50</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Beng%20Mealea%20by%20Tuk%20Tuk%20for%20%2450" target="_blank">Book Now</a>
+</div>
+           
+
+    </div>
+
+</section>
+<div class="service">
+    <h2 id="private-car">Private Car Tour Packages</h2>
+<div class="tour">
+    <img src="Angkor-wat.jpg" alt="Angkor Wat temple">
+    <h3>1. Sunrise / Sunset + Small Tour</h3>
+    <p><strong>$40</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Small%20Tour%20by%20Private%20Car%20for%20%2440" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Preah-Khan.jpg" alt="Preah Khan temple">
+    <h3>2. Sunrise / Sunset + Big Tour</h3>
+    <p><strong>$40</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Big%20Tour%20by%20Private%20Car%20for%20%2440" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Bayon.jpg" alt="Bayon temple">
+    <h3>3. Small Tour + Big Tour</h3>
+    <p><strong>$45</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Big%20Tour%20by%20Private%20Car%20for%20%2445" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Banteay-Srey.jpg" alt="Banteay Srei temple">
+    <h3>4. Small Tour + Banteay Srei</h3>
+    <p><strong>$50</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Banteay%20Srei%20by%20Private%20Car%20for%20%2450" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Banteay-Srey.jpg" alt="Banteay Srei temple">
+    <h3>5. Big Tour + Banteay Srei</h3>
+    <p><strong>$50</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Big%20Tour%20%2B%20Banteay%20Srei%20by%20Private%20Car%20for%20%2450" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Kbal-Spean.jpg" alt="Kbal Spean temple">
+    <h3>6. Banteay Srei + Kbal Spean</h3>
+    <p><strong>$55</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Kbal%20Spean%20by%20Private%20Car%20for%20%2455" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Bakong.jpg" alt="Bakong temple">
+    <h3>7. Small / Big Tour + Roluos Group</h3>
+    <p><strong>$50</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20%2F%20Big%20Tour%20%2B%20Roluos%20Group%20by%20Private%20Car%20for%20%2450" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Beng-Mealea.jpg" alt="Beng Mealea temple">
+    <h3>8. Roluos Group + Floating Village + Beng Mealea</h3>
+    <p><strong>$70</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Roluos%20Group%20%2B%20Floating%20Village%20%2B%20Beng%20Mealea%20by%20Private%20Car%20for%20%2470" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Beng-Mealea.jpg" alt="Beng Mealea temple">
+    <h3>9. Banteay Srei + Beng Mealea</h3>
+    <p><strong>$70</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Beng%20Mealea%20by%20Private%20Car%20for%20%2470" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Kulen-Mountain.jpg" alt="Kulen Mountain">
+    <h3>10. Banteay Srei + Kulen Mountain</h3>
+    <p><strong>$75</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Banteay%20Srei%20%2B%20Kulen%20Mountain%20by%20Private%20Car%20for%20%2475" target="_blank">Book Now</a>
+</div>
+
+<div class="tour">
+    <img src="Kulen-Mountain.jpg" alt="Kulen Mountain">
+    <h3>11. Kulen Mountain + Beng Mealea</h3>
+    <p><strong>$80</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Kulen%20Mountain%20%2B%20Beng%20Mealea%20by%20Private%20Car%20for%20%2480" target="_blank">Book Now</a>
+</div>
+</div>
+<div class="service">
+    <h2>Airport Pick-up & Transfer</h2>
+    <div class="tour">
+    <h3>Airport Pick-up or Drop-off</h3>
+    <p><strong>$30 / One Way</strong></p>
+    <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Airport%20Pick-up%20or%20Drop-off%20by%20Private%20Car%20for%20%2430%20one%20way" target="_blank">Book Now</a>
+</div>
+</div>
+</div>
+    <section class="about">
+    <h2 id="about">About Us</h2>
+    <p>
+        Welcome to Explore Siem Reap!
+        We are a local tourism service provider based in Siem Reap, Cambodia.
+        We offer reliable and affordable Tuk Tuk tours, private car tours,
+        and airport transfer services.
+    </p>
+    <p>
+        Our goal is to help you explore the beauty of Angkor Wat,
+        ancient temples, and local attractions with comfort and
+        a friendly local experience.
+    </p>
+    <p>
+        Explore Siem Reap – Discover Cambodia with Us!
+    </p>
+</section>
+<section class="why-us">
+<h2>Why Choose Us?</h2>
+<div class="why-item">
+    <h3>Local Experience</h3>
+    <p>Discover Siem Reap with friendly local drivers who know the area.</p>
+</div>
+
+<div class="why-item">
+    <h3>Affordable Prices</h3>
+    <p>Enjoy comfortable transportation at reasonable prices.</p>
+</div>
+
+<div class="why-item">
+    <h3>Friendly Service</h3>
+    <p>We are happy to help make your trip enjoyable and memorable.</p>
+</div>
+
+<div class="why-item">
+    <h3>Easy Booking</h3>
+    <p>Contact us directly through WhatsApp for easy booking.</p>
+</div>
+</section>
+<footer id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Siem Reap, Cambodia</p>
+<p>📱 WhatsApp:
+    <a href="https://wa.me/85598257958" target="_blank">
+        +855 98 257 958
+    </a>
+</p>
+
+<p>🌏 Explore Siem Reap | Discover Cambodia</p>
+
+<p>We are ready to help you explore Cambodia!</p>
+
+</footer>
+
+</body>
+
+</html>
