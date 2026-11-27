@@ -301,6 +301,91 @@
             text-decoration: underline;
         }
 
+
+        /* Elegant entrance and scroll animations */
+        @keyframes heroTextReveal {
+            from {
+                opacity: 0;
+                transform: translateY(22px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes heroImageZoom {
+            from { background-size: 100% 100%; }
+            to { background-size: 110% 110%; }
+        }
+
+        .hero {
+            animation: heroImageZoom 22s ease-in-out infinite alternate;
+        }
+
+        .hero h1,
+        .hero p,
+        .hero .button {
+            opacity: 0;
+            animation: heroTextReveal 0.9s ease forwards;
+        }
+
+        .hero h1 { animation-delay: 0.2s; }
+        .hero p { animation-delay: 0.45s; }
+        .hero .button { animation-delay: 0.7s; }
+
+        /* Scroll-reveal elements are hidden only after JavaScript is ready. */
+        .js-reveal .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(24px);
+            transition:
+                opacity 0.8s ease,
+                transform 0.8s ease;
+        }
+
+        .js-reveal .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .js-reveal .service:nth-child(2),
+        .js-reveal .why-item:nth-child(2) {
+            transition-delay: 0.12s;
+        }
+
+        .js-reveal .service:nth-child(3),
+        .js-reveal .why-item:nth-child(3) {
+            transition-delay: 0.24s;
+        }
+
+        .js-reveal .why-item:nth-child(4) {
+            transition-delay: 0.36s;
+        }
+
+        .tour img {
+            transition: transform 0.7s ease;
+        }
+
+        .tour img:hover {
+            transform: scale(1.025);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .js-reveal .reveal-on-scroll {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
         /* Mobile layout */
         @media (max-width: 600px) {
             header {
@@ -600,5 +685,40 @@
         <p>🌏 Explore Siem Reap | Discover Cambodia</p>
         <p>We are ready to help you explore Cambodia!</p>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const revealElements = document.querySelectorAll(
+                ".services h2, .service, .tuk-tuk-tours h2, " +
+                ".tuk-tuk-tours > .section-description, .tour, " +
+                ".private-car-tours h2, .private-car-tours > .section-description, " +
+                ".price-note, .about, .why-us h2, .why-item, footer h2, footer p"
+            );
+
+            if (!("IntersectionObserver" in window)) {
+                return;
+            }
+
+            document.documentElement.classList.add("js-reveal");
+            revealElements.forEach((element) => {
+                element.classList.add("reveal-on-scroll");
+            });
+
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12,
+                rootMargin: "0px 0px -40px 0px"
+            });
+
+            revealElements.forEach((element) => revealObserver.observe(element));
+        });
+    </script>
+
 </body>
 </html>
