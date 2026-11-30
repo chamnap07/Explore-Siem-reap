@@ -182,6 +182,19 @@
             line-height: 1.6;
         }
 
+        .tour .itinerary {
+            margin: 0 0 16px 20px;
+            padding: 0;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .tour .itinerary-label {
+            color: #173b35;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
         .tour strong {
             color: #d6a84f;
             font-size: 20px;
@@ -266,6 +279,89 @@
         .why-item p {
             color: #444;
             line-height: 1.6;
+        }
+
+        /* Driving experience and customer reviews */
+        .experience,
+        .reviews {
+            background: #f4f7f5;
+            padding: 40px 25px;
+            margin: 40px auto;
+            max-width: 1000px;
+            border-radius: 12px;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .experience h2,
+        .reviews h2 {
+            color: #173b35;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .experience p {
+            color: #444;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .review-form {
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #ddd;
+            text-align: left;
+        }
+
+        .review-form label {
+            display: block;
+            color: #173b35;
+            font-weight: bold;
+            margin: 14px 0 6px;
+        }
+
+        .review-form input,
+        .review-form select,
+        .review-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd5d1;
+            border-radius: 7px;
+            font: inherit;
+            background: #fff;
+            color: #333;
+        }
+
+        .review-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .review-form button {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 13px 25px;
+            border: 0;
+            border-radius: 8px;
+            background: #25D366;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .review-form button:hover {
+            background: #128C7E;
+        }
+
+        .review-note {
+            max-width: 650px;
+            margin: 0 auto 20px;
+            color: #555;
         }
 
         /* Footer */
@@ -443,6 +539,8 @@
             <a href="#home">Home</a>
             <a href="#tuktuk">Tuk Tuk</a>
             <a href="#private-car">Private Car</a>
+            <a href="#experience">My Experience</a>
+            <a href="#reviews">Reviews</a>
             <a href="#about">About Us</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -483,6 +581,12 @@
             <div class="tour">
                 <img src="Sunrise-Small-Tour.jpg" alt="Sunrise small tour">
                 <h3>1. Sunrise / Sunset + Small Tour</h3>
+                <p class="itinerary-label">Small Tour includes:</p>
+                <ul class="itinerary">
+                    <li>Angkor Wat</li>
+                    <li>Bayon Temple</li>
+                    <li>Ta Prohm Temple</li>
+                </ul>
                 <p>Price: <strong>$25</strong></p>
                 <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Small%20Tour%20by%20Tuk%20Tuk%20for%20%2425" target="_blank" rel="noopener">Book Now</a>
             </div>
@@ -490,6 +594,14 @@
             <div class="tour">
                 <img src="Preah-Khan.jpg" alt="Preah Khan temple">
                 <h3>2. Sunrise / Sunset + Big Tour</h3>
+                <p class="itinerary-label">Big Tour includes:</p>
+                <ul class="itinerary">
+                    <li>Preah Khan</li>
+                    <li>Neak Pean</li>
+                    <li>Ta Som</li>
+                    <li>East Mebon</li>
+                    <li>Pre Rup</li>
+                </ul>
                 <p>Price: <strong>$25</strong></p>
                 <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Big%20Tour%20by%20Tuk%20Tuk%20for%20%2425" target="_blank" rel="noopener">Book Now</a>
             </div>
@@ -497,6 +609,11 @@
             <div class="tour">
                 <img src="Bayon.jpg" alt="Bayon temple">
                 <h3>3. Small Tour + Big Tour</h3>
+                <p class="itinerary-label">Includes all Small Tour and Big Tour temples:</p>
+                <ul class="itinerary">
+                    <li>Angkor Wat, Bayon Temple, and Ta Prohm Temple</li>
+                    <li>Preah Khan, Neak Pean, Ta Som, East Mebon, and Pre Rup</li>
+                </ul>
                 <p>Price: <strong>$30</strong></p>
                 <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Big%20Tour%20by%20Tuk%20Tuk%20for%20%2430" target="_blank" rel="noopener">Book Now</a>
             </div>
@@ -551,6 +668,12 @@
             <div class="tour">
                 <img src="Angkor-wat.jpg" alt="Angkor Wat temple">
                 <h3>1. Sunrise / Sunset + Small Tour</h3>
+                <p class="itinerary-label">Small Tour includes:</p>
+                <ul class="itinerary">
+                    <li>Angkor Wat</li>
+                    <li>Bayon Temple</li>
+                    <li>Ta Prohm Temple</li>
+                </ul>
                 <p>Price: <strong>$40</strong></p>
                 <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Small%20Tour%20by%20Private%20Car%20for%20%2440" target="_blank" rel="noopener">Book Now</a>
             </div>
@@ -558,6 +681,14 @@
             <div class="tour">
                 <img src="Preah-Khan.jpg" alt="Preah Khan temple">
                 <h3>2. Sunrise / Sunset + Big Tour</h3>
+                <p class="itinerary-label">Big Tour includes:</p>
+                <ul class="itinerary">
+                    <li>Preah Khan</li>
+                    <li>Neak Pean</li>
+                    <li>Ta Som</li>
+                    <li>East Mebon</li>
+                    <li>Pre Rup</li>
+                </ul>
                 <p>Price: <strong>$40</strong></p>
                 <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Sunrise%20%2F%20Sunset%20%2B%20Big%20Tour%20by%20Private%20Car%20for%20%2440" target="_blank" rel="noopener">Book Now</a>
             </div>
@@ -565,6 +696,11 @@
             <div class="tour">
                 <img src="Bayon.jpg" alt="Bayon temple">
                 <h3>3. Small Tour + Big Tour</h3>
+                <p class="itinerary-label">Includes all Small Tour and Big Tour temples:</p>
+                <ul class="itinerary">
+                    <li>Angkor Wat, Bayon Temple, and Ta Prohm Temple</li>
+                    <li>Preah Khan, Neak Pean, Ta Som, East Mebon, and Pre Rup</li>
+                </ul>
                 <p>Price: <strong>$45</strong></p>
                 <a href="https://wa.me/85598257958?text=Hello%2C%20I%20want%20to%20book%20Small%20Tour%20%2B%20Big%20Tour%20by%20Private%20Car%20for%20%2445" target="_blank" rel="noopener">Book Now</a>
             </div>
@@ -636,6 +772,63 @@
             </div>
         </section>
 
+        <section class="experience" id="experience">
+            <h2>More Than 10 Years of Local Driving Experience</h2>
+            <p>
+                Your journey is in the hands of an experienced local driver. I have
+                worked in tourism transportation in Siem Reap for more than 10 years,
+                beginning my journey as a Tuk Tuk driver.
+            </p>
+            <p>
+                Over the years, I have built experience and trust with visitors from
+                around the world. As tourism and our community have developed, I have
+                also had the opportunity to provide private car services. Today, I am
+                happy to continue serving travelers with both Tuk Tuk and private car
+                transportation.
+            </p>
+            <p>
+                Whether you choose a Tuk Tuk or a private car, my goal is to offer
+                friendly, reliable service and help you enjoy the temples and beauty
+                of Siem Reap at a comfortable pace.
+            </p>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <h2>Share Your Experience</h2>
+            <p class="review-note">
+                Have you completed a trip with us? Your feedback and rating mean a lot.
+                Please share your experience to help future travelers choose their tour.
+            </p>
+
+            <form class="review-form" id="customer-review-form">
+                <label for="review-name">Your name (optional)</label>
+                <input type="text" id="review-name" name="name" placeholder="Enter your name">
+
+                <label for="review-vehicle">Which service did you use?</label>
+                <select id="review-vehicle" name="vehicle" required>
+                    <option value="">Choose a service</option>
+                    <option value="Tuk Tuk">Tuk Tuk</option>
+                    <option value="Private Car">Private Car</option>
+                    <option value="Airport Transfer">Airport Transfer</option>
+                </select>
+
+                <label for="review-rating">Your rating</label>
+                <select id="review-rating" name="rating" required>
+                    <option value="">Select your rating</option>
+                    <option value="5/5 - Excellent">★★★★★ - Excellent (5/5)</option>
+                    <option value="4/5 - Very good">★★★★☆ - Very good (4/5)</option>
+                    <option value="3/5 - Good">★★★☆☆ - Good (3/5)</option>
+                    <option value="2/5 - Could be better">★★☆☆☆ - Could be better (2/5)</option>
+                    <option value="1/5 - Needs improvement">★☆☆☆☆ - Needs improvement (1/5)</option>
+                </select>
+
+                <label for="review-message">Your review</label>
+                <textarea id="review-message" name="message" placeholder="Tell us about your trip and service..." required></textarea>
+
+                <button type="submit">Send Review via WhatsApp</button>
+            </form>
+        </section>
+
         <section class="about" id="about">
             <h2>About Us</h2>
             <p>
@@ -692,7 +885,7 @@
                 ".services h2, .service, .tuk-tuk-tours h2, " +
                 ".tuk-tuk-tours > .section-description, .tour, " +
                 ".private-car-tours h2, .private-car-tours > .section-description, " +
-                ".price-note, .about, .why-us h2, .why-item, footer h2, footer p"
+                ".price-note, .experience, .reviews, .about, .why-us h2, .why-item, footer h2, footer p"
             );
 
             if (!("IntersectionObserver" in window)) {
@@ -717,6 +910,29 @@
             });
 
             revealElements.forEach((element) => revealObserver.observe(element));
+        });
+
+        // Send customer feedback to the business WhatsApp number.
+        document.addEventListener("DOMContentLoaded", () => {
+            const reviewForm = document.getElementById("customer-review-form");
+
+            reviewForm.addEventListener("submit", (event) => {
+                event.preventDefault();
+
+                const name = document.getElementById("review-name").value.trim() || "Not provided";
+                const vehicle = document.getElementById("review-vehicle").value;
+                const rating = document.getElementById("review-rating").value;
+                const message = document.getElementById("review-message").value.trim();
+
+                const reviewText =
+                    "Hello Explore Siem Reap! I would like to share my trip review.%0A" +
+                    "Name: " + encodeURIComponent(name) + "%0A" +
+                    "Service: " + encodeURIComponent(vehicle) + "%0A" +
+                    "Rating: " + encodeURIComponent(rating) + "%0A" +
+                    "Review: " + encodeURIComponent(message);
+
+                window.open("https://wa.me/85598257958?text=" + reviewText, "_blank", "noopener");
+            });
         });
     </script>
 
