@@ -534,6 +534,190 @@
             }
         }
 
+
+        /* =================================
+        CHAMNAP MORN H - DRIVING EXPERIENCE
+        ================================= */
+
+        .experience {
+            max-width: 1100px;
+        }
+
+        .experience-intro {
+            max-width: 760px;
+            margin: 0 auto 28px;
+        }
+
+        .driver-name {
+            color: #173b35;
+            font-size: 25px;
+            margin: 5px 0 15px;
+        }
+
+        .experience-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .experience-photo {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .experience-photo img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.6s ease;
+        }
+
+        .experience-photo:hover img {
+            transform: scale(1.04);
+        }
+
+        .experience-photo figcaption {
+            padding: 12px;
+            color: #555;
+            font-size: 14px;
+        }
+
+        /* =================================
+        CUSTOMER REVIEWS
+        ================================= */
+
+        .reviews {
+            max-width: 1100px;
+        }
+
+        .review-summary {
+            max-width: 850px;
+            margin: 0 auto 25px;
+            padding: 20px;
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 10px;
+            text-align: left;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .summary-stars,
+        .review-stars {
+            color: #d6a84f;
+            font-size: 21px;
+            letter-spacing: 2px;
+        }
+
+        .review-list {
+            max-width: 850px;
+            margin: 0 auto 30px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            text-align: left;
+        }
+
+        .review-card {
+            background: white;
+            border: 1px solid #e3e3e3;
+            border-radius: 10px;
+            padding: 22px;
+            box-shadow: 0 3px 10px #eee;
+        }
+
+        .review-card h3 {
+            color: #222;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .review-card .review-message {
+            line-height: 1.7;
+            margin-top: 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .review-meta {
+            color: #777;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .review-date {
+            color: #999;
+            font-size: 12px;
+            margin-top: 7px;
+        }
+
+        .empty-reviews {
+            grid-column: 1 / -1;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            color: #666;
+            text-align: center;
+        }
+
+        /* Interactive star rating */
+
+        .rating-picker {
+            display: flex;
+            gap: 7px;
+            margin: 8px 0;
+        }
+
+        .rating-picker button {
+            background: transparent;
+            color: #ccc;
+            border: none;
+            font-size: 32px;
+            padding: 3px;
+            cursor: pointer;
+        }
+
+        .rating-picker button.selected,
+        .rating-picker button:hover {
+            color: #d6a84f;
+        }
+
+        .review-status {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .review-status.error {
+            color: #b42318;
+        }
+
+        .review-status.success {
+            color: #18794e;
+        }
+
+        /* Mobile responsive layout */
+
+        @media (max-width: 650px) {
+            .experience-gallery,
+            .review-list {
+                grid-template-columns: 1fr;
+            }
+
+            .experience-photo img {
+                height: 220px;
+            }
+        }
+
+
         /* Footer */
         footer {
             background: #173b35;
@@ -942,121 +1126,180 @@
             </div>
         </section>
 
-        <section class="driver-profile reveal-on-scroll" id="experience">
+        <section class="experience" id="experience">
+
             <h2>Meet Your Local Driver</h2>
-            <p class="driver-intro">A friendly local guide to help you discover the beauty of Siem Reap.</p>
 
-            <p class="driver-name">Chamnap Mornh</p>
-            <p class="driver-role">Your Local Siem Reap Driver</p>
+            <div class="experience-intro">
 
-            <div class="driver-photos">
-                <figure>
-                    <img src="images/chamnap-tuk-tuk-1.jpg"
-                         alt="Chamnap Mornh driving his Tuk Tuk in Siem Reap">
-                    <figcaption>Exploring Siem Reap by Tuk Tuk</figcaption>
-                </figure>
-                <figure>
-                    <img src="images/chamnap-tuk-tuk-2.jpg"
-                         alt="Chamnap Mornh providing Tuk Tuk service to visitors">
-                    <figcaption>Ready to welcome you on your journey</figcaption>
-                </figure>
+                <h3 class="driver-name">Chamnap Mornh</h3>
+
+                <p>
+                    Hello and welcome to Siem Reap! My name is
+                    Chamnap Mornh, and I have more than 10 years
+                    of experience in tourism transportation.
+                    I began my journey as a Tuk Tuk driver and
+                    gradually gained experience welcoming
+                    visitors from around the world.
+                </p>
+
+                <p>
+                    Over the years, I have also had the opportunity
+                    to provide private car services. I enjoy meeting
+                    people from different countries and helping
+                    them discover the beauty of Cambodia.
+                </p>
+
+                <p>
+                    Whether you choose a Tuk Tuk or private car,
+                    my goal is to provide friendly, safe, reliable,
+                    and comfortable transportation throughout
+                    your journey in Siem Reap.
+                </p>
+
             </div>
 
-            <p>
-                Hello! My name is Chamnap Mornh, and I am a local from Siem Reap, Cambodia.
-                I have more than 10 years of experience in tourism transportation, beginning
-                my journey as a Tuk Tuk driver.
-            </p>
-            <p>
-                Over the years, I have welcomed visitors from around the world and gained
-                valuable knowledge of the temples, roads, and local attractions. Today, I
-                provide both Tuk Tuk and private car services.
-            </p>
-            <p>
-                My goal is to make your visit comfortable, enjoyable, and memorable.
-                I look forward to showing you the wonders of Siem Reap!
-            </p>
+            <div class="experience-gallery">
+
+                <div class="experience-photo">
+                    <img src="images/chamnap-tuk-tuk-1.jpg"
+                        alt="Chamnap Mornh driving a Tuk Tuk">
+                    <figcaption>
+                        Enjoying the journey as a local Tuk Tuk driver.
+                    </figcaption>
+                </div>
+
+                <div class="experience-photo">
+                    <img src="images/chamnap-tuk-tuk-2.jpg"
+                        alt="Chamnap Mornh providing driving services">
+                    <figcaption>
+                        Welcoming travelers and sharing local experiences.
+                    </figcaption>
+                </div>
+
+            </div>
+
         </section>
 
+        
         <section class="reviews" id="reviews">
+
             <h2>Customer Reviews</h2>
 
-            <div class="review-summary">
-                <span class="review-stars" aria-label="Example five-star rating">★★★★★</span>
-                <span class="example-badge">Example design</span>
-            </div>
-
-            <div class="review-list">
-                <article class="review-card">
-                    <h3>Example Guest – United Kingdom</h3>
-                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <blockquote>
-                        "Amazing experience! Our driver was friendly, professional, and
-                        very knowledgeable about the temples."
-                    </blockquote>
-                    <p class="review-meta">Private Car · Small Tour</p>
-                </article>
-
-                <article class="review-card">
-                    <h3>Example Guest – Australia</h3>
-                    <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                    <blockquote>
-                        "We really enjoyed the Tuk Tuk ride. Everything was comfortable
-                        and well organized."
-                    </blockquote>
-                    <p class="review-meta">Tuk Tuk · Big Tour</p>
-                </article>
-            </div>
-
-            <p class="review-disclaimer">
-                Illustrative examples only, not actual customer reviews. Replace these
-                examples with genuine guest feedback before publishing.
-            </p>
-
-            <h3 class="review-form-heading">Share Your Experience</h3>
             <p class="review-note">
-                Have you completed a trip with Chamnap? Your feedback and rating mean a lot.
-                Please share your experience to help future travelers choose their tour.
+                Read what our travelers say about their experiences
+                and share your own feedback.
             </p>
 
-            <form class="review-form" id="customer-review-form">
-                <label for="review-name">Your name (optional)</label>
-                <input type="text" id="review-name" name="name" placeholder="Enter your name">
+            <!-- Overall rating -->
+            <div class="review-summary">
 
-                <label for="review-vehicle">Which service did you use?</label>
-                <select id="review-vehicle" name="vehicle" required>
-                    <option value="">Choose a service</option>
+                <div>
+                    <strong>Customer Rating</strong>
+
+                    <div class="summary-stars" id="average-stars">
+                        ☆☆☆☆☆
+                    </div>
+
+                    <span id="average-rating">No ratings yet</span>
+
+                    <span id="review-count">(0 reviews)</span>
+                </div>
+
+                <span>Real experiences from our guests</span>
+
+            </div>
+
+            <!-- Reviews displayed publicly -->
+            <div class="review-list" id="review-list">
+
+                <p class="empty-reviews">
+                    Loading customer reviews...
+                </p>
+
+            </div>
+
+            <h2>Share Your Experience</h2>
+
+            <p class="review-note">
+                Have you completed a trip with us?
+                Please leave your rating and feedback.
+            </p>
+
+            <!-- Review form -->
+            <form class="review-form" id="customer-review-form">
+
+                <label for="review-name">Your Name</label>
+
+                <input type="text"
+                    id="review-name"
+                    maxlength="80"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="review-country">Your Country</label>
+
+                <input type="text"
+                    id="review-country"
+                    maxlength="80"
+                    placeholder="e.g. United Kingdom">
+
+                <label for="review-vehicle">Transportation</label>
+
+                <select id="review-vehicle" required>
+                    <option value="">Choose transportation</option>
                     <option value="Tuk Tuk">Tuk Tuk</option>
                     <option value="Private Car">Private Car</option>
                     <option value="Airport Transfer">Airport Transfer</option>
                 </select>
 
-                <label for="review-tour">Which tour did you take? (optional)</label>
-                <select id="review-tour" name="tour">
-                    <option value="">Choose a tour (optional)</option>
+                <label for="review-tour">Tour Package</label>
+
+                <select id="review-tour" required>
+                    <option value="">Choose your tour</option>
                     <option value="Small Tour">Small Tour</option>
                     <option value="Big Tour">Big Tour</option>
-                    <option value="Small Tour + Big Tour">Small Tour + Big Tour</option>
-                    <option value="Other tour / transfer">Other tour / transfer</option>
+                    <option value="Small Tour + Big Tour">
+                        Small Tour + Big Tour
+                    </option>
+                    <option value="Other tour / service">
+                        Other tour / service
+                    </option>
                 </select>
 
-                <label for="review-rating">Your rating</label>
-                <select id="review-rating" name="rating" required>
-                    <option value="">Select your rating</option>
-                    <option value="5/5 - Excellent">★★★★★ - Excellent (5/5)</option>
-                    <option value="4/5 - Very good">★★★★☆ - Very good (4/5)</option>
-                    <option value="3/5 - Good">★★★☆☆ - Good (3/5)</option>
-                    <option value="2/5 - Could be better">★★☆☆☆ - Could be better (2/5)</option>
-                    <option value="1/5 - Needs improvement">★☆☆☆☆ - Needs improvement (1/5)</option>
-                </select>
+                <label>Your Rating</label>
 
-                <label for="review-message">Your review</label>
-                <textarea id="review-message" name="message"
-                          placeholder="Tell us about your trip and service..." required></textarea>
+                <div class="rating-picker" id="rating-picker">
 
-                <button type="submit">Send Review via WhatsApp</button>
+                    <button type="button" data-rating="1">★</button>
+                    <button type="button" data-rating="2">★</button>
+                    <button type="button" data-rating="3">★</button>
+                    <button type="button" data-rating="4">★</button>
+                    <button type="button" data-rating="5">★</button>
+
+                </div>
+
+                <input type="hidden" id="review-rating" required>
+
+                <label for="review-message">Your Review</label>
+
+                <textarea id="review-message"
+                        maxlength="1200"
+                        placeholder="Tell us about your experience..."
+                        required></textarea>
+
+                <button type="submit" id="review-submit">
+                    Submit Review
+                </button>
+
+                <p class="review-status" id="review-status"
+                role="status">
+                </p>
+
             </form>
+
         </section>
+
 
         <section class="about" id="about">
             <h2>About Us</h2>
